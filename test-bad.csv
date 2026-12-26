@@ -1,0 +1,4 @@
+date,sku,units,promotion
+2026-01-01,SKU-TEST,10,0
+2026-01-02,SKU-TEST,-5,0
+2026-01-03,SKU-TEST,12,0
